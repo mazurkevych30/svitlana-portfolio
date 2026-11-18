@@ -1,3 +1,5 @@
+import HeroGrid from "@/components/HeroGrid";
+
 export default function Home() {
   return (
     <main className="min-h-screen flex flex-col items-center justify-center px-4 text-center bg-cream text-dark">
@@ -8,6 +10,7 @@ export default function Home() {
       <button className="bg-terracotta text-milk-white px-8 py-3 rounded-full hover:opacity-90 transition cursor-pointer">
         Enter Site
       </button>
+      <HeroGrid />
     </main>
   );
 }

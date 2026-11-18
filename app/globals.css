@@ -80,4 +80,9 @@
       font-size: 24px;
     }
   }
+
+    .photo-card {
+      @apply relative overflow-hidden rounded-2xl;
+    }
 }
+
