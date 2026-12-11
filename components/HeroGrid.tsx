@@ -30,11 +30,15 @@ const heroPhotos = [
 
 const HeroGrid = () => {
   return (
-    <div className="w-full max-w-6xl grid grid-cols-2 md:grid-cols-4 md:grid-rows-2 md:h-125 gap-4">
+    <div className="section-container grid grid-cols-2 md:grid-cols-4 md:grid-rows-2 md:h-125 gap-4">
       {heroPhotos.map((photo, ind) => (
         <div
           key={ind}
-          className={`photo-card ${ind === 0 ? "col-span-2 h-80 md:row-span-2 md:h-auto" : "h-48 md:h-auto"}`}
+          className={`photo-card ${
+            ind === 0
+              ? "col-span-2 h-80 md:row-span-2 md:h-auto"
+              : "h-48 md:h-auto"
+          } ${ind >= 3 ? "hidden md:block" : ""}`}
         >
           <Image
             src={photo.src}

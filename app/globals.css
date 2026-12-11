@@ -81,8 +81,14 @@
     }
   }
 
-    .photo-card {
-      @apply relative overflow-hidden rounded-2xl;
-    }
 }
 
+@layer components {
+  .section-container {
+    @apply w-full max-w-6xl mx-auto px-4 md:px-8;
+  }
+
+  .photo-card {
+    /* @apply relative overflow-hidden rounded-2xl; */
+  }
+}
