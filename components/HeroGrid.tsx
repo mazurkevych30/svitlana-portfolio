@@ -34,7 +34,7 @@ const HeroGrid = () => {
       {heroPhotos.map((photo, ind) => (
         <div
           key={ind}
-          className={`photo-card ${
+          className={`relative overflow-hidden rounded-2xl ${
             ind === 0
               ? "col-span-2 h-80 md:row-span-2 md:h-auto"
               : "h-48 md:h-auto"
@@ -44,6 +44,12 @@ const HeroGrid = () => {
             src={photo.src}
             alt={photo.alt}
             fill
+            loading={ind === 0 ? "eager" : "lazy"}
+            sizes={
+              ind === 0
+                ? "(max-width: 768px) 100vw, 560px"
+                : "(max-width: 768px) 50vw, 280px"
+            }
             className="object-cover object-top"
           />
         </div>
