@@ -1,4 +1,5 @@
 import About from "@/components/About";
+import Gallery from "@/components/Gallery";
 import HeroGrid from "@/components/HeroGrid";
 
 export default function Home() {
@@ -24,6 +25,7 @@ export default function Home() {
       </section>
 
       <About />
+      <Gallery />
     </main>
   );
 }

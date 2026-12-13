@@ -2,17 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-interface NavLink {
-  label: string;
-  href: string;
-}
-
-const navLinks: NavLink[] = [
-  { label: "My BIO", href: "#about" },
-  { label: "View Gallery", href: "#gallery" },
-  { label: "Take a Shoot", href: "#pricing" },
-  { label: "Contacts", href: "#contact" },
-];
+import { navLinks } from "@/data/navigation";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);

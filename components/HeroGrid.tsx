@@ -1,32 +1,6 @@
 import Image from "next/image";
 
-const heroPhotos = [
-  {
-    id: 1,
-    src: "/images/hero-1.webp",
-    alt: "Outdoor portrait photography in Birmingham",
-  },
-  {
-    id: 2,
-    src: "/images/hero-2.webp",
-    alt: "Natural light portrait session in Staffordshire",
-  },
-  {
-    id: 3,
-    src: "/images/hero-3.webp",
-    alt: "Editorial maternity photoshoot in the West Midlands",
-  },
-  {
-    id: 4,
-    src: "/images/hero-4.webp",
-    alt: "Personal branding photography in Birmingham",
-  },
-  {
-    id: 5,
-    src: "/images/hero-5.webp",
-    alt: "Lifestyle portrait photography by Svitlana GN",
-  },
-];
+import { heroPhotos } from "@/data/gallery";
 
 const HeroGrid = () => {
   return (
