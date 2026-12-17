@@ -1,6 +1,7 @@
 import About from "@/components/About";
 import Gallery from "@/components/Gallery";
 import HeroGrid from "@/components/HeroGrid";
+import Pricing from "@/components/Pricing";
 
 export default function Home() {
   return (
@@ -26,6 +27,7 @@ export default function Home() {
 
       <About />
       <Gallery />
+      <Pricing />
     </main>
   );
 }
